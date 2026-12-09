@@ -10,4 +10,6 @@ Need:
 - RPI Cooling
 - BNC Adapter
 - BNC Cables
-- Design & Print Enclosure 
+- Design & Print Enclosure
+
+- https://digikey.com/short/q7jd7td9
